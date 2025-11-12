@@ -1,0 +1,12 @@
+{
+  "packages": {
+    "test": {
+      "files": [
+        {
+          "path": "test.cpp",
+          "url": "idk"
+        }
+      ]
+    }
+  }
+}
